@@ -22,11 +22,11 @@ describe('Public USDC Option Websocket Client', () => {
       wsClientOptions,
       getSilentLogger('expectSuccessNoAuth')
     );
-    // logAllEvents(wsClient);
   });
 
   beforeEach(() => {
     wsClient.removeAllListeners();
+    // logAllEvents(wsClient);
   });
 
   afterAll(() => {
