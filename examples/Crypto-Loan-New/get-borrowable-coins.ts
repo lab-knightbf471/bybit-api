@@ -11,10 +11,7 @@ async function getBorrowableCoins() {
       vipLevel: 'VIP5',
     });
 
-    console.log(
-      'Get Borrowable Coins Response:',
-      JSON.stringify(response, null, 2),
-    );
+    console.log(response);
   } catch (error) {
     console.error('Error:', error);
   }

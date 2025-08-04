@@ -12,10 +12,7 @@ async function getMaxCollateralAmount() {
       currency: 'BTC',
     });
 
-    console.log(
-      'Get Max Collateral Amount Response:',
-      JSON.stringify(response, null, 2),
-    );
+    console.log(response);
   } catch (error) {
     console.error('Error:', error);
   }
